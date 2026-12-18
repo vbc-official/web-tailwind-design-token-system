@@ -1,0 +1,17 @@
+{
+  "name": "web-tailwind-design-token-system",
+  "displayName": "Tailwind CSS Design Tokens and Responsive Utility Architecture (Hệ thống Design Tokens Tailwind CSS và Kiến trúc Utility Responsive)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-tailwind-design-token-system",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tailwind CSS Design Tokens and Responsive Utility Architecture | Hệ thống Design Tokens Tailwind CSS và Kiến trúc Utility Responsive - Thiết lập kiến trúc design token Tailwind CSS mở",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-tailwind-design-token-system (Hệ thống Design Tokens Tailwind CSS và Kiến trúc Utility Responsive) to my current task",
+    "Validate inputs and checklist for web-tailwind-design-token-system"
+  ]
+}
